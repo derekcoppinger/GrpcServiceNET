@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "dc7FEhh1KBbM38UIUArurpmcZBSxk7+WefsGnmYxPqA=",
+  "Source": "GrpcServiceNET",
+  "BasePath": "_content/GrpcServiceNET",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
